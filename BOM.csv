@@ -14,5 +14,6 @@ CAN-Transceiver,Part,1,0.62,6.20,https://www.digikey.de/de/products/detail/nxp-u
 Mikrocontroller-Modul,Part,1,2.59,25.90,https://de.aliexpress.com/item/1005009290726598.html,AliExpress,Grant,,16,U3,ESP32-S2 Mini,Modul,,ESP32-S2 Mini,10,""
 Stiftleiste,Part,2,0.75,15.00,https://www.digikey.de/de/products/detail/harwin-inc/M20-9970846/3727902,DigiKey,Grant,,17,U3,"2x8, 2,54mm",THT,Harwin,M20-9970846,20,""
 Buchsenleiste,Part,2,0.85,17.00,https://www.digikey.de/de/products/detail/sullins-connector-solutions/PPPC082LFBN-RC/810248,DigiKey,Grant,,18,U3,"2x8, 2,54mm",THT,Sullins,PPPC082LFBN-RC,20,""
-Leiterplatte,PCB,1,0.438,4.38,,JLCPCB,Grant,,19,PCB,CAN-Bus Hauptplatine,,,,10,
-Total,,,,131.74,,,,,,,,,,,,
+Leiterplatte,PCB,1,2.29,22.90,,multi-circuit-boards,Grant,,19,PCB,CAN-Bus Hauptplatine,,,,10,
+Versand,Shipping,1,25.00,25.00,,,Grant,,,,,,,,,
+Total,,,,175.26,,,,,,,,,,,,
